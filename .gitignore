@@ -1,0 +1,12 @@
+# Visual Studio files
+.vs/
+x64/
+Debug/
+Release/
+*.user
+*.obj
+*.pdb
+*.idb
+*.tlog
+*.log
+*.ilk
