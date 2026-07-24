@@ -2,7 +2,7 @@
 // =======================================================
 // Team Member: Shehab Eldin Osama
 // Task: Planet System Definition & Global Variables
-// =======================================================
+
 #ifdef _WIN32
 #include <windows.h>
 #endif
