@@ -1,7 +1,5 @@
 
-// =======================================================
-// Team Member: Shehab Eldin Osama
-// Task: Planet System Definition & Global Variables
+
 
 #ifdef _WIN32
 #include <windows.h>
@@ -83,10 +81,7 @@ static void drawOrbitRing(float radius) {
     glEnable(GL_TEXTURE_2D);
 }
 
-// =======================================================
-// Team Member: mohamed hossam 
-// Task: Rendering Utilities, Materials & Basic Shapes
-// =======================================================
+
 
 static void drawRings(float inner, float outer) {
     int steps = 64;
@@ -147,10 +142,7 @@ static void drawLabel(const char* text, float x, float y, float z) {
     glEnable(GL_LIGHTING);
 }
 
-// =======================================================
-// Team Member: ziad essam 
-// Task: Environment Generation (Stars & Asteroid Belt)
-// =======================================================
+
 
 static void drawSkybox() {
     glPushMatrix();
@@ -220,10 +212,7 @@ static void drawAsteroidBelt() {
     glEnable(GL_LIGHTING);
 }
 
-// =======================================================
-// Team Member: hazem ahmed 
-// Task: 2D HUD & On-Screen UI Overlay
-// =======================================================
+
 
 static void renderText2D(int x, int y, const char* text, void* font = GLUT_BITMAP_HELVETICA_12) {
     glRasterPos2i(x, y);
@@ -288,10 +277,7 @@ static void drawHUD() {
     glPopMatrix();
 }
 
-// =======================================================
-// Team Member: mazen
-// Task: Camera Viewport, Lighting Setup & Scene Initialization
-// =======================================================
+
 
 static void display() {
     glClear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT);
@@ -354,10 +340,7 @@ static void display() {
         glRotatef(p.orbitAngle, 0, 1, 0);
         glTranslatef(p.orbitRadius, 0, 0);
 
- // =======================================================
- // Team Member: Mohamed Abdelaziz 
- // Task: Celestial Bodies Rendering (Sun Glow & Earth/Moon System)
- // =======================================================
+
 
         if (isSun) {
             glDisable(GL_LIGHTING);
@@ -421,10 +404,6 @@ static void display() {
             glPopMatrix();
         }
 
-// =======================================================
-// Team Member: ziad wael
-// Task: Planet Rings Display & Window Projection (Reshape)
-// =======================================================
 
 
         if (p.hasRings) {
@@ -467,10 +446,7 @@ static void reshape(int w, int h) {
     glLoadIdentity();
 }
 
-// =======================================================
-// Team Member: mohamed emad 
-// Task: Animation Timing (Timer) & Keyboard Controls
-// =======================================================
+
 
 static void timer(int) {
     int now = glutGet(GLUT_ELAPSED_TIME);
@@ -536,10 +512,7 @@ static void keyboard(unsigned char key, int, int) {
     glutPostRedisplay();
 }
 
-// =======================================================
-// Team Member: shehab amgad
-// Task: Mouse Camera Controls & Texture Loading Implementation
-// =======================================================
+
 
 static void mouseButton(int button, int state, int x, int y) {
     if (state == GLUT_DOWN) {
@@ -600,10 +573,6 @@ GLuint loadTexture(const char* filename, bool useAlpha = false) {
     return texID;
 }
 
-// =======================================================
-// Team Member: Shahd Ahmed
-// Task: OpenGL Initialization & Application Entry Point
-// =======================================================
 static void initGL() {
     glClearColor(0.0f, 0.0f, 0.03f, 1.0f);
     glEnable(GL_DEPTH_TEST);
